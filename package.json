@@ -27,12 +27,12 @@
     ],
     "dependencies": {
         "@astrojs/check": "^0.9.12",
-        "@astrojs/sitemap": "^3.7.7",
-        "astro": "^7.5.3",
+        "@astrojs/sitemap": "^3.7.8",
+        "astro": "^7.5.4",
         "astro-icon": "^1.2.0",
         "autoprefixer": "^10.7.1",
         "date-fns": "^4.4.0",
-        "glob": "^15.0.10",
+        "glob": "^15.0.19",
         "globals": "^17.15.1",
         "gray-matter": "^4.0.3"
     },
@@ -48,7 +48,7 @@
         "stylelint-config-html": "^2.0.0",
         "stylelint-config-standard": "^41.1.0",
         "typescript": "^6.0.3",
-        "typescript-eslint": "^8.77.0"
+        "typescript-eslint": "^8.79.0"
     },
     "allowScripts": {
         "fsevents@2.3.3": true,
